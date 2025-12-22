@@ -1,0 +1,182 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Trip Planner - Plan Your Dream Adventure{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="home-container">
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Plan Your Dream
+                <span class="gradient-text">Adventure</span>
+            </h1>
+            <p class="hero-subtitle">
+                Create amazing itineraries with interactive maps, smart routing, and real-time travel times
+            </p>
+            <div class="hero-buttons">
+                <a href="{% url 'trip_planner' %}" class="btn-hero btn-primary-hero">
+                    <i class="bi bi-map"></i>
+                    Start Planning
+                </a>
+                <a href="{% url 'profile' %}" class="btn-hero btn-secondary-hero">
+                    <i class="bi bi-collection"></i>
+                    View My Trips
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <div class="stat-text">Interactive Maps</div>
+                </div>
+                <div class="stat-item">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                    <div class="stat-text">Smart Routing</div>
+                </div>
+                <div class="stat-item">
+                    <i class="bi bi-clock-fill"></i>
+                    <div class="stat-text">Real-Time Updates</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <h2 class="section-title">Amazing Features</h2>
+
+        <div class="features-grid">
+            <div class="feature-card card-1">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-map-fill"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Interactive Maps</h3>
+                <p class="feature-description">
+                    Visualize your entire journey with beautiful Google Maps integration.
+                    See all your destinations at a glance with numbered markers and routes.
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Google Maps</span>
+                    <span class="tag">Markers</span>
+                    <span class="tag">Routes</span>
+                </div>
+            </div>
+
+            <div class="feature-card card-2">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-search"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Smart Location Search</h3>
+                <p class="feature-description">
+                    Find any venue instantly with Google Places autocomplete.
+                    Get accurate addresses and locations with intelligent suggestions.
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Autocomplete</span>
+                    <span class="tag">Places API</span>
+                    <span class="tag">Fast</span>
+                </div>
+            </div>
+
+            <div class="feature-card card-3">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-calendar-event-fill"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Multi-Day Planning</h3>
+                <p class="feature-description">
+                    Organize your trip across multiple days with unlimited venues.
+                    Perfect for weekend getaways or month-long adventures!
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Unlimited Days</span>
+                    <span class="tag">Flexible</span>
+                    <span class="tag">Easy</span>
+                </div>
+            </div>
+
+            <div class="feature-card card-4">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-speedometer2"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Travel Time Calculation</h3>
+                <p class="feature-description">
+                    Automatically calculate walking, driving, or transit times between venues.
+                    Plan your day perfectly with accurate time estimates.
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Auto-Calculated</span>
+                    <span class="tag">Accurate</span>
+                    <span class="tag">Multiple Modes</span>
+                </div>
+            </div>
+
+            <div class="feature-card card-5">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-cloud-check-fill"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Auto-Save Everything</h3>
+                <p class="feature-description">
+                    Never lose your plans! Every change is automatically saved to the database.
+                    Access your trips anytime, anywhere.
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Real-Time</span>
+                    <span class="tag">Persistent</span>
+                    <span class="tag">Secure</span>
+                </div>
+            </div>
+
+            <div class="feature-card card-6">
+                <div class="feature-icon">
+                    <div class="icon-circle">
+                        <i class="bi bi-folder-fill"></i>
+                    </div>
+                </div>
+                <h3 class="feature-title">Multiple Trips</h3>
+                <p class="feature-description">
+                    Create and manage unlimited trips. Switch between vacations, business trips,
+                    and weekend getaways with ease.
+                </p>
+                <div class="feature-tags">
+                    <span class="tag">Unlimited</span>
+                    <span class="tag">Organized</span>
+                    <span class="tag">Switchable</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Start Your Adventure?</h2>
+            <p class="cta-subtitle">Join thousands of travelers planning their perfect trips</p>
+            <a href="{% url 'trip_planner' %}" class="btn-cta">
+                <span>Create Your First Trip</span>
+                <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+        <div class="cta-decoration"></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/home.js' %}"></script>
+{% endblock %}
